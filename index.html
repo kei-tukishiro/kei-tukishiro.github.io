@@ -22,26 +22,24 @@ try {
 } catch (e) {}
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>月城 螢 ｜ 公式リンク</title>
-<meta name="description" content="歌と雑談で夜を届ける歌い手「月城 螢（つきしろ けい）」の公式リンク集です。歌ってみた7曲メドレー、YouTube・ツイキャス・TikTok・Xの各アカウントへご案内します。 Official links for Kei Tukishiro, a Japanese utaite and live streamer — start with the 7-song cover medley.">
+<title>月城 螢（つきしろ けい）｜ 歌い手・ライブ配信者の公式リンク</title>
+<meta name="description" content="歌と雑談で夜を届ける歌い手・ライブ配信者「月城 螢（つきしろ けい）」の公式リンク集です。歌ってみたメドレー、YouTube・ツイキャス・TikTok・Xの各アカウントへご案内します。 Official links for Kei Tukishiro, a Japanese utaite and live streamer — start with the cover-song medley.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="月城 螢 ｜ 公式リンク">
-<meta property="og:description" content="歌と雑談で夜を届ける歌い手「月城 螢（つきしろ けい）」の公式リンク集です。まずは歌ってみた7曲メドレーから。 Official links for Kei Tukishiro — a Japanese utaite & live streamer. Start with the 7-song cover medley.">
+<meta property="og:title" content="月城 螢（つきしろ けい）｜ 歌い手・ライブ配信者の公式リンク">
+<meta property="og:description" content="歌と雑談で夜を届ける歌い手・ライブ配信者「月城 螢（つきしろ けい）」の公式リンク集です。まずは歌ってみたメドレーから。 Official links for Kei Tukishiro — a Japanese utaite & live streamer. Start with the cover-song medley.">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:url" content="https://kei-tukishiro.github.io/">
 <meta property="og:image" content="https://kei-tukishiro.github.io/ogp.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="月城 螢 ｜ 歌ってみた7曲メドレー / 毎晩24:00ごろ配信">
+<meta property="og:image:alt" content="月城 螢 ｜ 歌ってみたメドレー / 毎晩24:00ごろ配信">
 <meta property="og:site_name" content="月城 螢 公式リンク">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://kei-tukishiro.github.io/ogp.png">
-<meta name="twitter:image:alt" content="月城 螢 ｜ 歌ってみた7曲メドレー / 毎晩24:00ごろ配信">
+<meta name="twitter:image:alt" content="月城 螢 ｜ 歌ってみたメドレー / 毎晩24:00ごろ配信">
 <meta name="theme-color" content="#0b0b17">
 <link rel="canonical" href="https://kei-tukishiro.github.io/">
-<link rel="preconnect" href="https://www.youtube.com">
-<link rel="preconnect" href="https://i.ytimg.com">
 <link rel="icon" href="avatar.png">
 <link rel="apple-touch-icon" href="avatar.png">
 <style>
@@ -53,19 +51,13 @@ try {
     --pink:#ff7ac8;
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  html{-webkit-text-size-adjust:100%}
+  html{-webkit-text-size-adjust:100%;background:#0b0b17}
   body{
     position:relative;
     min-height:100vh;
     font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic",system-ui,-apple-system,sans-serif;
     color:var(--ink);
     background:var(--bg);
-    background-image:
-      radial-gradient(circle at 50% -10%, rgba(170,150,255,.38) 0%, rgba(170,150,255,0) 46%),
-      radial-gradient(circle at 92% 8%, rgba(120,190,255,.14) 0%, rgba(120,190,255,0) 40%),
-      radial-gradient(circle at 0% 82%, rgba(255,170,220,.12) 0%, rgba(255,170,220,0) 45%),
-      linear-gradient(180deg,#0b0b17 0%,#0d0a1c 55%,#0b0b17 100%);
-    background-attachment:fixed;
     display:flex;justify-content:center;
     padding:34px 20px 48px;
     line-height:1.7;
@@ -73,6 +65,15 @@ try {
     overflow-x:hidden;
   }
   body.lock{overflow:hidden}
+  /* 背景のグラデーションは固定レイヤーに置く（background-attachment:fixed はモバイルでスクロールを重くするため） */
+  body::after{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
+    background-image:
+      radial-gradient(circle at 50% -10%, rgba(170,150,255,.38) 0%, rgba(170,150,255,0) 46%),
+      radial-gradient(circle at 92% 8%, rgba(120,190,255,.14) 0%, rgba(120,190,255,0) 40%),
+      radial-gradient(circle at 0% 82%, rgba(255,170,220,.12) 0%, rgba(255,170,220,0) 45%),
+      linear-gradient(180deg,#0b0b17 0%,#0d0a1c 55%,#0b0b17 100%);
+  }
   /* 夜空の星 */
   body::before{
     content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
@@ -144,6 +145,31 @@ try {
     transition:background .2s,border-color .2s;
   }
   .hero-sub:hover,.hero-sub:active{background:rgba(190,150,255,.18);border-color:rgba(215,185,255,.7)}
+
+  /* ===== 生配信中バナー（live.json） ===== */
+  .live{margin-top:20px;text-align:left}
+  .live[hidden]{display:none}
+  .live-in{
+    position:relative;display:flex;align-items:center;gap:12px;
+    padding:13px 16px;border-radius:16px;text-decoration:none;color:#fff;
+    background:linear-gradient(135deg,rgba(255,58,86,.94) 0%,rgba(255,110,160,.88) 100%);
+    border:1px solid rgba(255,255,255,.45);
+    box-shadow:0 8px 26px rgba(190,30,70,.36);
+    transition:transform .18s;
+  }
+  .live-in:hover,.live-in:active{transform:translateY(-1px)}
+  .live:not([hidden]) + .hero{margin-top:14px}
+  .live-dot{display:inline-block;animation:livePulse 1.6s ease-in-out infinite alternate}
+  @keyframes livePulse{from{opacity:1}to{opacity:.4}}
+  .live-txt{display:flex;flex-direction:column;line-height:1.35;min-width:0}
+  .live-kicker{font-size:9.5px;font-weight:800;letter-spacing:.18em;opacity:.95}
+  .live-title{font-size:14.5px;font-weight:700;letter-spacing:.02em;margin-top:1px}
+  .live-meta{display:flex;align-items:center;gap:8px;font-size:11px;margin-top:4px}
+  .live-pf{
+    padding:1px 8px;border-radius:999px;font-size:10px;letter-spacing:.04em;
+    background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.38);
+  }
+  .live-cta{margin-left:auto;font-size:12px;font-weight:700;letter-spacing:.04em;white-space:nowrap}
 
   /* ===== バブの案内ウィンドウ ===== */
   .babu{margin-top:26px;text-align:left;position:relative}
@@ -252,12 +278,12 @@ try {
   }
   .medley-cta:hover,.medley-cta:active{transform:translateY(-1px);box-shadow:0 10px 30px rgba(200,40,90,.4)}
   .medley-cta .mc-ico{font-size:11px;opacity:.95}
-  .medley.flash .player{animation:playerPulse 1.7s ease-out}
-  @keyframes playerPulse{
-    0%{box-shadow:0 10px 34px rgba(0,0,0,.45),0 0 0 0 rgba(255,165,220,.7)}
-    65%{box-shadow:0 10px 34px rgba(0,0,0,.45),0 0 0 15px rgba(255,165,220,0)}
-    100%{box-shadow:0 10px 34px rgba(0,0,0,.45),0 0 30px rgba(180,130,255,.22)}
+  .medley.flash .player::after{
+    content:"";position:absolute;inset:0;z-index:2;border-radius:inherit;pointer-events:none;
+    box-shadow:inset 0 0 0 3px rgba(255,175,225,.95),inset 0 0 42px rgba(255,160,215,.5);
+    opacity:0;animation:playerPulse 1.7s ease-out;
   }
+  @keyframes playerPulse{0%{opacity:1}65%{opacity:.18}100%{opacity:0}}
   .player{
     position:relative;width:100%;aspect-ratio:16/9;border-radius:18px;overflow:hidden;
     background:#15112a;
@@ -265,18 +291,23 @@ try {
     box-shadow:0 10px 34px rgba(0,0,0,.45),0 0 30px rgba(180,130,255,.22);
   }
   .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;z-index:1}
-  .player-fallback{
-    position:absolute;inset:0;z-index:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
+  /* ファサード：タップされるまで YouTube を読み込まない（軽いサムネイル＋再生ボタン） */
+  .player-poster{
+    position:absolute;inset:0;z-index:0;display:block;padding:0;border:0;overflow:hidden;
+    text-decoration:none;color:#f2ecff;
     background:
       radial-gradient(circle at 30% 20%, rgba(180,140,255,.30) 0%, rgba(180,140,255,0) 55%),
-      radial-gradient(circle at 78% 80%, rgba(255,140,200,.22) 0%, rgba(255,140,200,0) 55%),
       linear-gradient(135deg,#1b1536 0%,#241a44 50%,#1a1230 100%);
-    color:#d9d0f6;font-size:11.5px;letter-spacing:.10em;
   }
-  .player-fallback .pf-play{
-    width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;
-    background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
-    box-shadow:0 0 24px rgba(190,140,255,.35);font-size:15px;padding-left:3px;
+  .player-poster[hidden]{display:none}
+  .player-poster img{width:100%;height:100%;object-fit:cover;display:block;opacity:.94;transition:opacity .2s}
+  .player-poster:hover img,.player-poster:focus-visible img{opacity:1}
+  .player-poster .pf-play{
+    position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;font-size:20px;padding-left:4px;
+    background:rgba(16,12,32,.52);border:1.5px solid rgba(255,255,255,.78);
+    box-shadow:0 0 26px rgba(190,140,255,.5),0 6px 18px rgba(0,0,0,.4);
+    -webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);
   }
 
   .links{display:flex;flex-direction:column;gap:12px;margin-top:28px}
@@ -307,12 +338,14 @@ try {
     background:linear-gradient(135deg,rgba(255,120,180,.30) 0%,rgba(150,110,255,.34) 55%,rgba(120,180,255,.20) 100%);
     border-color:rgba(255,190,225,.60);
     box-shadow:0 8px 26px rgba(0,0,0,.30),0 0 30px rgba(255,120,190,.30);
-    animation:newGlow 3.4s ease-in-out infinite alternate;
   }
-  @keyframes newGlow{
-    from{box-shadow:0 8px 26px rgba(0,0,0,.30),0 0 22px rgba(255,120,190,.22)}
-    to{box-shadow:0 8px 26px rgba(0,0,0,.30),0 0 40px rgba(255,140,210,.45)}
+  /* 脈打つ光は box-shadow を動かさず、重ねた光の不透明度だけを動かす（合成のみで済む） */
+  a.link.new::after{
+    content:"";position:absolute;inset:-1px;border-radius:inherit;pointer-events:none;
+    box-shadow:0 0 26px rgba(255,130,195,.65);
+    opacity:.4;animation:newGlow 3.4s ease-in-out infinite alternate;
   }
+  @keyframes newGlow{from{opacity:.25}to{opacity:1}}
   a.link.new .ico{color:#ffe0f4}
   .badge{
     display:inline-block;font-size:10px;letter-spacing:.08em;font-weight:600;
@@ -410,16 +443,18 @@ try {
     padding:14px 34px;border-radius:999px;color:#fff;font-size:14px;font-weight:700;letter-spacing:.08em;
     background:linear-gradient(135deg,rgba(150,120,255,.9) 0%,rgba(255,140,200,.8) 100%);
     border:1px solid rgba(255,255,255,.35);
+    position:relative;
     box-shadow:0 10px 34px rgba(120,80,220,.45),0 0 34px rgba(255,140,200,.4);
-    animation:enterPulse 2.6s ease-in-out infinite;
     transition:transform .2s;
+  }
+  .intro-enter::after{
+    content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+    box-shadow:0 0 32px rgba(255,145,205,.6);
+    opacity:.35;animation:enterPulse 2.6s ease-in-out infinite alternate;
   }
   .intro-enter:hover,.intro-enter:active{transform:translateY(-2px)}
   .intro-enter .en{font-size:9.5px;font-weight:600;letter-spacing:.22em;opacity:.85}
-  @keyframes enterPulse{
-    0%,100%{box-shadow:0 10px 34px rgba(120,80,220,.45),0 0 30px rgba(255,140,200,.35)}
-    50%{box-shadow:0 10px 34px rgba(120,80,220,.55),0 0 48px rgba(255,150,210,.6)}
-  }
+  @keyframes enterPulse{from{opacity:.25}to{opacity:1}}
   .intro-hint{margin-top:22px;font-size:11px;letter-spacing:.08em;color:#8b83b3}
   .intro-skip{
     position:fixed;top:14px;right:14px;z-index:160;
@@ -520,18 +555,50 @@ try {
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "月城 螢",
-  "alternateName": ["月城蛍", "Tsukishiro Kei", "Kei Tukishiro", "TSUKISHIRO KEI"],
-  "url": "https://kei-tukishiro.github.io/",
-  "image": "https://kei-tukishiro.github.io/avatar.png",
-  "description": "歌と雑談で夜を届ける歌い手・ライブ配信者。毎晩24:00ごろからツイキャスで配信中（木曜は定期歌枠）。歌ってみた7曲メドレー公開中。",
-  "jobTitle": "歌い手・ライブ配信者",
-  "sameAs": [
-    "https://www.youtube.com/@kei_tukishiro",
-    "https://twitcasting.tv/kei_tukishiro",
-    "https://www.tiktok.com/@kei_tukishiro",
-    "https://x.com/kei_tukishiro"
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://kei-tukishiro.github.io/#person",
+      "name": "月城 螢",
+      "alternateName": ["つきしろ けい", "月城蛍", "Tsukishiro Kei", "Kei Tukishiro", "TSUKISHIRO KEI"],
+      "url": "https://kei-tukishiro.github.io/",
+      "image": "https://kei-tukishiro.github.io/avatar.png",
+      "description": "歌と雑談で夜を届ける歌い手・ライブ配信者。毎晩24:00ごろからツイキャスで配信中（木曜は定期歌枠）。歌ってみたメドレー公開中。",
+      "jobTitle": "歌い手・ライブ配信者",
+      "knowsLanguage": ["ja", "en"],
+      "sameAs": [
+        "https://www.youtube.com/@kei_tukishiro",
+        "https://twitcasting.tv/kei_tukishiro",
+        "https://www.tiktok.com/@kei_tukishiro",
+        "https://x.com/kei_tukishiro"
+      ]
+    },
+    {
+      "@type": "MusicGroup",
+      "@id": "https://kei-tukishiro.github.io/#musicgroup",
+      "name": "月城 螢",
+      "alternateName": ["Tsukishiro Kei", "Kei Tukishiro"],
+      "url": "https://kei-tukishiro.github.io/",
+      "image": "https://kei-tukishiro.github.io/ogp.png",
+      "logo": "https://kei-tukishiro.github.io/avatar.png",
+      "description": "歌ってみた・歌枠を中心に活動する歌い手。ルームNo.4、ヴァンパイア、キメラ、酔いどれ知らず、ブリキノダンス、ロウワー、Fire◎Flower、ヒバナなどを歌唱。",
+      "genre": ["歌ってみた", "J-POP", "ボカロ"],
+      "member": { "@id": "https://kei-tukishiro.github.io/#person" },
+      "sameAs": [
+        "https://www.youtube.com/@kei_tukishiro",
+        "https://twitcasting.tv/kei_tukishiro",
+        "https://www.tiktok.com/@kei_tukishiro",
+        "https://x.com/kei_tukishiro"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://kei-tukishiro.github.io/#website",
+      "url": "https://kei-tukishiro.github.io/",
+      "name": "月城 螢 公式リンク",
+      "inLanguage": ["ja", "en"],
+      "publisher": { "@id": "https://kei-tukishiro.github.io/#person" }
+    }
   ]
 }
 </script>
@@ -566,19 +633,33 @@ try {
   <div class="moon">🌙</div>
 
   <div class="avatar">
-    <img src="avatar.png" alt="月城 螢" width="600" height="600" fetchpriority="high" decoding="async">
+    <img src="avatar.webp" alt="月城 螢" width="480" height="480" fetchpriority="high" decoding="async">
   </div>
   <h1 class="name">月城 螢</h1>
   <div class="reading">TSUKISHIRO KEI</div>
   <div class="ensub">Kei Tukishiro — Japanese Utaite &amp; Live Streamer</div>
   <p class="tagline" data-en="Singing covers and chatting the night away.<br>Live every night around midnight (JST) — Thursdays are singing-stream night.">歌と雑談で夜を届ける歌い手です。<br>毎晩24:00ごろから配信しています（木曜は定期歌枠）。</p>
 
+  <!-- 生配信中バナー（live.json の live が true のときだけ表示） -->
+  <div class="live" id="liveBanner" hidden aria-live="polite">
+    <a class="live-in" id="liveLink" href="https://twitcasting.tv/kei_tukishiro" target="_blank" rel="noopener">
+      <span class="live-txt">
+        <span class="live-kicker"><span class="live-dot" aria-hidden="true">🔴</span> LIVE NOW</span>
+        <span class="live-title" id="liveTitle" data-en="Kei is live right now!">ただいま生配信中！</span>
+        <span class="live-meta">
+          <span class="live-pf" id="livePf" data-en="TwitCasting">ツイキャス</span>
+          <span class="live-cta" data-en="Watch ›">観る ›</span>
+        </span>
+      </span>
+    </a>
+  </div>
+
   <!-- まず1曲 → 歌枠へ の導線 -->
   <div class="hero">
     <button type="button" class="hero-play" id="listenBtn">
       <span class="hp-ico" aria-hidden="true">▶</span>
       <span class="hp-txt">
-        <b data-en="Listen first — 7-song medley">まず1曲、聴いてみる</b>
+        <b data-en="Listen first — cover medley">まず1曲、聴いてみる</b>
         <small data-en="About 70 seconds of highlights">約70秒のハイライト</small>
       </span>
     </button>
@@ -591,7 +672,7 @@ try {
   <!-- 相棒犬バブの案内ウィンドウ -->
   <section class="babu" aria-labelledby="babuLabel">
     <div class="babu-plate">
-      <img class="babu-icon" src="babu.png" alt="バブ" width="152" height="152" decoding="async">
+      <img class="babu-icon" src="babu.webp" alt="バブ" width="96" height="96" loading="lazy" decoding="async">
       <span class="babu-id">
         <span class="babu-name" id="babuLabel" data-en="Babu <span>Kei&#39;s Partner Dog</span>">バブ<span>Kei&#39;s Partner Dog</span></span>
         <span class="babu-lv" data-en="Lv.1 Walk Buddy">Lv.1 おさんぽ係</span>
@@ -613,20 +694,20 @@ try {
     <small data-en="1 min read">1分で読める</small>
   </button>
 
-  <section class="medley" aria-label="歌ってみた7曲メドレー" data-en-label="7-song cover medley">
+  <section class="medley" aria-label="歌ってみたメドレー" data-en-label="cover-song medley">
     <div class="medley-head">
-      <div class="medley-title" data-en="🎵 Start here — 7-song cover medley">🎵 まずはこれから！歌ってみた7曲メドレー</div>
+      <div class="medley-title" data-en="🎵 Start here — cover-song medley">🎵 まずはこれから！歌ってみたメドレー</div>
       <div class="medley-sub" data-en="Highlights in about 70 seconds">約70秒で聴けるハイライト</div>
     </div>
-    <div class="player">
-      <div class="player-fallback" aria-hidden="true"><span class="pf-play">▶</span><span data-en="7-song cover medley">7曲メドレー</span></div>
-      <iframe
-        src="https://www.youtube.com/embed/PNj8YuUegvo?rel=0"
-        title="月城 螢 歌ってみた7曲メドレー"
-        loading="lazy"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen></iframe>
+    <div class="player" id="medleyPlayer">
+      <a class="player-poster" id="playerPoster"
+         href="https://www.youtube.com/watch?v=PNj8YuUegvo"
+         target="_blank" rel="noopener"
+         aria-label="歌ってみたメドレーを再生する（YouTube）"
+         data-en-label="Play the cover-song medley (YouTube)">
+        <img src="medley.webp" alt="" width="860" height="484" loading="lazy" decoding="async">
+        <span class="pf-play" aria-hidden="true">▶</span>
+      </a>
     </div>
     <p class="medley-songs" data-en="7 tracks: Room No.4 / Vampire / Chimera / Yoidore Shirazu / Buriki no Dance / Lower / Fire◎Flower">収録曲：ルームNo.4・ヴァンパイア・キメラ・酔いどれ知らず・ブリキノダンス・ロウワー・Fire◎Flower</p>
     <a class="medley-cta" href="https://www.youtube.com/@kei_tukishiro" target="_blank" rel="noopener">
@@ -917,14 +998,79 @@ try {
       void medleyEl.offsetWidth;
       medleyEl.classList.add('flash');
       window.setTimeout(function () { medleyEl.classList.remove('flash'); }, 1800);
-      /* ユーザーのタップなので、そのまま再生を試みる（だめでもプレーヤーはそのまま） */
-      var fr = medleyEl.querySelector('iframe');
-      if (fr && !fr.getAttribute('data-autoplay')) {
-        fr.setAttribute('data-autoplay', '1');
-        fr.setAttribute('src', fr.getAttribute('src') + '&autoplay=1');
-      }
+      /* ユーザーのタップなので、プレーヤーを読み込んでそのまま再生する */
+      loadPlayer(true);
     });
   }
+
+  /* ---------- YouTube ファサード（タップされるまで iframe を作らない） ---------- */
+  var YT_ID = 'PNj8YuUegvo';
+  var playerEl = document.getElementById('medleyPlayer');
+  var posterBtn = document.getElementById('playerPoster');
+  var ytLoaded = false;
+
+  function loadPlayer(autoplay) {
+    if (!playerEl || ytLoaded) return;
+    ytLoaded = true;
+    var fr = document.createElement('iframe');
+    fr.setAttribute('src', 'https://www.youtube.com/embed/' + YT_ID + '?rel=0&playsinline=1' + (autoplay ? '&autoplay=1' : ''));
+    fr.setAttribute('title', '月城 螢 歌ってみたメドレー');
+    fr.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
+    fr.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+    fr.setAttribute('allowfullscreen', '');
+    playerEl.appendChild(fr);
+    if (posterBtn) posterBtn.hidden = true;
+  }
+  if (posterBtn) {
+    posterBtn.addEventListener('click', function (e) {
+      e.preventDefault();
+      loadPlayer(true);
+    });
+  }
+
+  /* ---------- 生配信中バナー（./live.json を毎回取り直す） ---------- */
+  var LIVE_PF = {
+    twitcasting: { ja: 'ツイキャス', en: 'TwitCasting' },
+    youtube: { ja: 'YouTube', en: 'YouTube' },
+    tiktok: { ja: 'TikTok', en: 'TikTok' }
+  };
+  var liveEl = document.getElementById('liveBanner');
+  var liveLink = document.getElementById('liveLink');
+  var liveTitleEl = document.getElementById('liveTitle');
+  var livePfEl = document.getElementById('livePf');
+
+  function esc(s) {
+    return String(s).replace(/[&<>"]/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+    });
+  }
+  /* 日英どちらの表示にも同じ文言を出す（切り替えで消えないように両方の属性を更新） */
+  function setBoth(el, ja, en) {
+    if (!el) return;
+    el.setAttribute('data-ja', ja);
+    el.setAttribute('data-en', en);
+    el.innerHTML = lang === 'en' ? en : ja;
+  }
+
+  function showLive(data) {
+    if (!liveEl || !data || data.live !== true) return;
+    var url = typeof data.url === 'string' ? data.url : '';
+    liveLink.setAttribute('href', /^https?:\/\//i.test(url) ? url : 'https://twitcasting.tv/kei_tukishiro');
+    var title = typeof data.title === 'string' ? data.title.trim() : '';
+    if (title) setBoth(liveTitleEl, esc(title), esc(title));
+    var key = (typeof data.platform === 'string' ? data.platform : '').toLowerCase();
+    if (LIVE_PF[key]) setBoth(livePfEl, LIVE_PF[key].ja, LIVE_PF[key].en);
+    else if (key) setBoth(livePfEl, esc(key), esc(key));
+    liveEl.hidden = false;
+  }
+
+  (function loadLive() {
+    if (!liveEl || !window.fetch) return;
+    fetch('./live.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (data) { if (data) showLive(data); })
+      .catch(function () { /* 取得できなければ何も出さない（レイアウトはそのまま） */ });
+  })();
 
   enterBtn.addEventListener('click', function () { closeIntro(false); });
   skipBtn.addEventListener('click', function () { closeIntro(true); });
