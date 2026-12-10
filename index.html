@@ -23,21 +23,21 @@ try {
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>月城 螢（つきしろ けい）｜ 歌い手・ライブ配信者の公式リンク</title>
-<meta name="description" content="歌と雑談で夜を届ける歌い手・ライブ配信者「月城 螢（つきしろ けい）」の公式リンク集です。歌ってみたメドレー、YouTube・ツイキャス・TikTok・Xの各アカウントへご案内します。 Official links for Kei Tukishiro, a Japanese utaite and live streamer — start with the cover-song medley.">
+<meta name="description" content="歌と雑談で夜を届ける歌い手・ライブ配信者「月城 螢（つきしろ けい）」の公式リンク集です。歌ってみた8曲メドレー、YouTube・ツイキャス・TikTok・Xの各アカウントへご案内します。 Official links for Kei Tukishiro, a Japanese utaite and live streamer — start with the cover-song medley.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="月城 螢（つきしろ けい）｜ 歌い手・ライブ配信者の公式リンク">
-<meta property="og:description" content="歌と雑談で夜を届ける歌い手・ライブ配信者「月城 螢（つきしろ けい）」の公式リンク集です。まずは歌ってみたメドレーから。 Official links for Kei Tukishiro — a Japanese utaite & live streamer. Start with the cover-song medley.">
+<meta property="og:description" content="歌と雑談で夜を届ける歌い手・ライブ配信者「月城 螢（つきしろ けい）」の公式リンク集です。まずは歌ってみた8曲メドレーから。 Official links for Kei Tukishiro — a Japanese utaite & live streamer. Start with the cover-song medley.">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:url" content="https://kei-tukishiro.github.io/">
 <meta property="og:image" content="https://kei-tukishiro.github.io/ogp.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="月城 螢 ｜ 歌ってみたメドレー / 毎晩24:00ごろ配信">
+<meta property="og:image:alt" content="月城 螢 ｜ 歌ってみた8曲メドレー / 毎晩24:00ごろ配信">
 <meta property="og:site_name" content="月城 螢 公式リンク">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://kei-tukishiro.github.io/ogp.png">
-<meta name="twitter:image:alt" content="月城 螢 ｜ 歌ってみたメドレー / 毎晩24:00ごろ配信">
+<meta name="twitter:image:alt" content="月城 螢 ｜ 歌ってみた8曲メドレー / 毎晩24:00ごろ配信">
 <meta name="theme-color" content="#0b0b17">
 <link rel="canonical" href="https://kei-tukishiro.github.io/">
 <link rel="icon" href="avatar.png">
@@ -59,7 +59,7 @@ try {
     color:var(--ink);
     background:var(--bg);
     display:flex;justify-content:center;
-    padding:34px 20px 48px;
+    padding:26px 20px 44px;
     line-height:1.7;
     -webkit-font-smoothing:antialiased;
     overflow-x:hidden;
@@ -92,10 +92,10 @@ try {
   @keyframes twinkle{from{opacity:.45}to{opacity:.9}}
   main{position:relative;z-index:1;width:100%;max-width:430px;text-align:center}
 
-  .moon{font-size:22px;letter-spacing:.4em;opacity:.55;margin-bottom:14px}
+  .moon{font-size:22px;letter-spacing:.4em;opacity:.55;margin-bottom:6px}
 
   .avatar{
-    width:134px;height:134px;margin:0 auto 20px;border-radius:50%;overflow:hidden;
+    width:134px;height:134px;margin:0 auto 14px;border-radius:50%;overflow:hidden;
     position:relative;
     box-shadow:
       0 0 0 2px rgba(255,255,255,.10),
@@ -115,10 +115,10 @@ try {
     font-size:34px;letter-spacing:.12em;font-weight:600;line-height:1.3;
   }
   .reading{font-size:11.5px;letter-spacing:.3em;color:var(--sub);margin-top:8px}
-  .tagline{font-size:13.5px;color:#cdc7e6;margin-top:16px;letter-spacing:.03em;line-height:1.9}
+  .tagline{font-size:13.5px;color:#cdc7e6;margin-top:12px;letter-spacing:.03em;line-height:1.9}
 
   /* ===== ヒーロー導線（まず1曲 → 歌枠へ） ===== */
-  .hero{margin-top:22px;display:flex;flex-direction:column;align-items:center;gap:10px}
+  .hero{margin-top:16px;display:flex;flex-direction:column;align-items:center;gap:10px}
   .hero-play{
     appearance:none;-webkit-appearance:none;font:inherit;cursor:pointer;
     display:flex;align-items:center;justify-content:center;gap:12px;
@@ -145,6 +145,28 @@ try {
     transition:background .2s,border-color .2s;
   }
   .hero-sub:hover,.hero-sub:active{background:rgba(190,150,255,.18);border-color:rgba(215,185,255,.7)}
+
+  /* ===== 配信ステータス（ファーストビューで「いつ・どこで」が分かる） ===== */
+  .status{
+    display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:5px 8px;
+    margin-top:12px;padding:7px 12px;border-radius:14px;
+    background:rgba(255,255,255,.055);border:1px solid rgba(200,175,255,.26);
+  }
+  .status .st-item{display:inline-flex;align-items:center;gap:5px;font-size:11px;letter-spacing:.01em;color:#d6cff2;line-height:1.5}
+  .status .st-item b{font-weight:700;color:#fff}
+  .status .st-sep{width:1px;height:13px;background:rgba(200,175,255,.35)}
+
+  /* ===== ヒーロー下の2ボタン（YouTube登録／ツイキャス） ===== */
+  .hero-btns{display:flex;gap:9px;width:100%}
+  .hero-btns .hero-sub{flex:1 1 0;justify-content:center;min-height:46px;padding:8px 10px;font-size:12px}
+  .hero-sub.yt{
+    background:linear-gradient(135deg,rgba(255,70,90,.30) 0%,rgba(255,140,190,.22) 100%);
+    border-color:rgba(255,160,190,.55);color:#fff;
+  }
+  .hero-sub.yt:hover,.hero-sub.yt:active{
+    background:linear-gradient(135deg,rgba(255,80,100,.44) 0%,rgba(255,150,200,.32) 100%);
+    border-color:rgba(255,200,220,.75);
+  }
 
   /* ===== 生配信中バナー（live.json） ===== */
   .live{margin-top:20px;text-align:left}
@@ -255,8 +277,8 @@ try {
   .guide-cta small{font-size:10px;color:#a79ecb;letter-spacing:.06em}
 
   /* メドレー */
-  .medley{margin-top:30px;text-align:left}
-  .medley-head{text-align:center;margin-bottom:12px}
+  .medley{margin-top:22px;text-align:left}
+  .medley-head{text-align:center;margin-bottom:10px}
   .medley-title{
     font-size:15px;font-weight:700;letter-spacing:.02em;
     background:linear-gradient(90deg,#f3e6ff 10%,#ffd1ee 55%,#c9b6ff 100%);
@@ -540,7 +562,25 @@ try {
   .gbtn.ghost{width:100%;justify-content:center;margin-top:10px;background:transparent;border-color:rgba(255,255,255,.12);color:#a79ecb}
   .guide-note{margin-top:14px;font-size:11px;letter-spacing:.04em;color:#7d75a5;line-height:1.8}
 
+  /* ===== PC幅：列を少し広げ、画面の余白に月光を置く ===== */
+  @media (min-width:900px){
+    body{padding-top:42px}
+    main{max-width:470px}
+    .avatar{width:150px;height:150px;margin-bottom:22px}
+    body::after{
+      background-image:
+        radial-gradient(circle at 50% -10%, rgba(170,150,255,.38) 0%, rgba(170,150,255,0) 46%),
+        radial-gradient(circle at 84% 16%, rgba(255,228,190,.12) 0%, rgba(255,228,190,0) 28%),
+        radial-gradient(circle at 12% 76%, rgba(255,170,220,.10) 0%, rgba(255,170,220,0) 32%),
+        radial-gradient(circle at 92% 8%, rgba(120,190,255,.14) 0%, rgba(120,190,255,0) 40%),
+        radial-gradient(circle at 0% 82%, rgba(255,170,220,.12) 0%, rgba(255,170,220,0) 45%),
+        linear-gradient(180deg,#0b0b17 0%,#0d0a1c 55%,#0b0b17 100%);
+    }
+  }
   @media (max-width:360px){
+    .hero-btns{flex-direction:column}
+    .hero-btns .hero-sub{width:100%}
+    .status .st-sep{display:none}
     .intro-title{font-size:19px}
     .babu-text{font-size:13px}
     a.link .label{font-size:14.5px}
@@ -563,7 +603,7 @@ try {
       "alternateName": ["つきしろ けい", "月城蛍", "Tsukishiro Kei", "Kei Tukishiro", "TSUKISHIRO KEI"],
       "url": "https://kei-tukishiro.github.io/",
       "image": "https://kei-tukishiro.github.io/avatar.png",
-      "description": "歌と雑談で夜を届ける歌い手・ライブ配信者。毎晩24:00ごろからツイキャスで配信中（木曜は定期歌枠）。歌ってみたメドレー公開中。",
+      "description": "歌と雑談で夜を届ける歌い手・ライブ配信者。毎晩24:00ごろからツイキャスで配信中（木曜24:30〜は定期歌枠）。歌ってみた8曲メドレー公開中。",
       "jobTitle": "歌い手・ライブ配信者",
       "knowsLanguage": ["ja", "en"],
       "sameAs": [
@@ -638,7 +678,14 @@ try {
   <h1 class="name">月城 螢</h1>
   <div class="reading">TSUKISHIRO KEI</div>
   <div class="ensub">Kei Tukishiro — Japanese Utaite &amp; Live Streamer</div>
-  <p class="tagline" data-en="Singing covers and chatting the night away.<br>Live every night around midnight (JST) — Thursdays are singing-stream night.">歌と雑談で夜を届ける歌い手です。<br>毎晩24:00ごろから配信しています（木曜は定期歌枠）。</p>
+  <p class="tagline" data-en="Singing covers and chatting the night away.<br>First-timers and quiet listeners are both welcome.">歌と雑談で夜を届ける歌い手です。<br>初見さんも、聴くだけでも大歓迎。</p>
+
+  <!-- 配信ステータス（いつ・どこで配信中か） -->
+  <div class="status" aria-label="配信スケジュール" data-en-label="Stream schedule">
+    <span class="st-item"><span aria-hidden="true">🌙</span><span data-en="Nightly 24:00 JST">毎晩 <b>24:00</b> ごろ〜 ツイキャス</span></span>
+    <span class="st-sep" aria-hidden="true"></span>
+    <span class="st-item"><span aria-hidden="true">🎤</span><span data-en="Thu 24:30 singing stream">木曜 <b>24:30</b>〜 定期歌枠</span></span>
+  </div>
 
   <!-- 生配信中バナー（live.json の live が true のときだけ表示） -->
   <div class="live" id="liveBanner" hidden aria-live="polite">
@@ -660,14 +707,43 @@ try {
       <span class="hp-ico" aria-hidden="true">▶</span>
       <span class="hp-txt">
         <b data-en="Listen first — cover medley">まず1曲、聴いてみる</b>
-        <small data-en="About 70 seconds of highlights">約70秒のハイライト</small>
+        <small data-en="8 covers in one highlight reel">8曲の聴きどころをまとめて</small>
       </span>
     </button>
-    <a class="hero-sub" href="https://twitcasting.tv/kei_tukishiro" target="_blank" rel="noopener">
-      <span aria-hidden="true">🌙</span>
-      <span data-en="Watch a singing stream on TwitCasting">ツイキャスで歌枠を見る</span>
-    </a>
+    <div class="hero-btns">
+      <a class="hero-sub yt" href="https://www.youtube.com/@kei_tukishiro?sub_confirmation=1" target="_blank" rel="noopener" aria-label="YouTube でチャンネル登録" data-en-label="Subscribe on YouTube">
+        <span aria-hidden="true">▶</span>
+        <span data-en="Subscribe">YouTube 登録</span>
+      </a>
+      <a class="hero-sub" href="https://twitcasting.tv/kei_tukishiro" target="_blank" rel="noopener" aria-label="ツイキャスで歌枠を見る" data-en-label="Watch singing streams on TwitCasting">
+        <span aria-hidden="true">🌙</span>
+        <span data-en="TwitCasting">ツイキャスで歌枠</span>
+      </a>
+    </div>
   </div>
+
+  <!-- 歌ってみた8曲メドレー（2026-12-10公開 / zzLA2lV1mcs） -->
+  <section class="medley" aria-label="歌ってみた8曲メドレー" data-en-label="8-song cover medley">
+    <div class="medley-head">
+      <div class="medley-title" data-en="🎵 The 8-song cover medley">🎵 歌ってみた8曲メドレー</div>
+      <div class="medley-sub" data-en="Highlights from all 8 covers">8曲の聴きどころをギュッと</div>
+    </div>
+    <div class="player" id="medleyPlayer">
+      <a class="player-poster" id="playerPoster"
+         href="https://www.youtube.com/watch?v=zzLA2lV1mcs"
+         target="_blank" rel="noopener"
+         aria-label="歌ってみた8曲メドレーを再生する（YouTube）"
+         data-en-label="Play the 8-song cover medley (YouTube)">
+        <img src="medley.webp" alt="" width="860" height="484" loading="lazy" decoding="async">
+        <span class="pf-play" aria-hidden="true">▶</span>
+      </a>
+    </div>
+    <p class="medley-songs" data-en="8 tracks: Hibana / Room No.4 / Vampire / Chimera / Yoidore Shirazu / Buriki no Dance / Lower / Fire◎Flower">収録曲：ヒバナ・ルームNo.4・ヴァンパイア・キメラ・酔いどれ知らず・ブリキノダンス・ロウワー・Fire◎Flower</p>
+    <a class="medley-cta" href="https://www.youtube.com/watch?v=zzLA2lV1mcs" target="_blank" rel="noopener">
+      <span class="mc-ico" aria-hidden="true">▶</span>
+      <span data-en="Open on YouTube">YouTubeでひらく</span>
+    </a>
+  </section>
 
   <!-- 相棒犬バブの案内ウィンドウ -->
   <section class="babu" aria-labelledby="babuLabel">
@@ -694,27 +770,6 @@ try {
     <small data-en="1 min read">1分で読める</small>
   </button>
 
-  <section class="medley" aria-label="歌ってみたメドレー" data-en-label="cover-song medley">
-    <div class="medley-head">
-      <div class="medley-title" data-en="🎵 Start here — cover-song medley">🎵 まずはこれから！歌ってみたメドレー</div>
-      <div class="medley-sub" data-en="Highlights in about 70 seconds">約70秒で聴けるハイライト</div>
-    </div>
-    <div class="player" id="medleyPlayer">
-      <a class="player-poster" id="playerPoster"
-         href="https://www.youtube.com/watch?v=PNj8YuUegvo"
-         target="_blank" rel="noopener"
-         aria-label="歌ってみたメドレーを再生する（YouTube）"
-         data-en-label="Play the cover-song medley (YouTube)">
-        <img src="medley.webp" alt="" width="860" height="484" loading="lazy" decoding="async">
-        <span class="pf-play" aria-hidden="true">▶</span>
-      </a>
-    </div>
-    <p class="medley-songs" data-en="7 tracks: Room No.4 / Vampire / Chimera / Yoidore Shirazu / Buriki no Dance / Lower / Fire◎Flower">収録曲：ルームNo.4・ヴァンパイア・キメラ・酔いどれ知らず・ブリキノダンス・ロウワー・Fire◎Flower</p>
-    <a class="medley-cta" href="https://www.youtube.com/@kei_tukishiro" target="_blank" rel="noopener">
-      <span class="mc-ico" aria-hidden="true">▶</span>
-      <span data-en="Watch more &amp; subscribe on YouTube">YouTubeで続きを聴く・チャンネル登録</span>
-    </a>
-  </section>
 
   <nav class="links" aria-label="公式リンク" data-en-label="Official links">
     <a class="link feature new" href="https://youtu.be/ZZTmmAHzPWo" target="_blank" rel="noopener">
@@ -723,7 +778,7 @@ try {
       <span class="arrow">›</span>
     </a>
 
-    <a class="link feature" href="https://www.youtube.com/@kei_tukishiro" target="_blank" rel="noopener">
+    <a class="link feature" href="https://www.youtube.com/@kei_tukishiro?sub_confirmation=1" target="_blank" rel="noopener">
       <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4L15.8 12l-6.2 3.6Z"/></svg></span>
       <span class="txt"><span class="label" data-en="YouTube Channel<span class=&quot;badge&quot;>Covers &amp; Live</span>">YouTube チャンネル<span class="badge">歌ってみた・ライブ</span></span><span class="sub" data-en="@kei_tukishiro — Subscribe for new covers">@kei_tukishiro ／ チャンネル登録はこちら</span></span>
       <span class="arrow">›</span>
@@ -779,7 +834,7 @@ try {
         <span class="gi" aria-hidden="true">🕛</span>
         <div>
           <b data-en="Every night around 24:00 JST">毎晩24:00ごろ〜 ツイキャスで配信</b>
-          <p data-en="Chat and songs on TwitCasting. Thursdays are the regular singing stream, so expect a full set of songs.">雑談＆歌配信をしています。木曜は定期歌枠の日。歌をたっぷり聴けます。</p>
+          <p data-en="Chat and songs on TwitCasting. Thursdays from 24:30 are the regular singing stream, so expect a full set of songs.">雑談＆歌配信をしています。木曜24:30からは定期歌枠。歌をたっぷり聴けます。</p>
         </div>
       </li>
       <li>
@@ -1004,7 +1059,7 @@ try {
   }
 
   /* ---------- YouTube ファサード（タップされるまで iframe を作らない） ---------- */
-  var YT_ID = 'PNj8YuUegvo';
+  var YT_ID = 'zzLA2lV1mcs';
   var playerEl = document.getElementById('medleyPlayer');
   var posterBtn = document.getElementById('playerPoster');
   var ytLoaded = false;
@@ -1014,7 +1069,7 @@ try {
     ytLoaded = true;
     var fr = document.createElement('iframe');
     fr.setAttribute('src', 'https://www.youtube.com/embed/' + YT_ID + '?rel=0&playsinline=1' + (autoplay ? '&autoplay=1' : ''));
-    fr.setAttribute('title', '月城 螢 歌ってみたメドレー');
+    fr.setAttribute('title', '月城 螢 歌ってみた8曲メドレー');
     fr.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
     fr.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
     fr.setAttribute('allowfullscreen', '');
