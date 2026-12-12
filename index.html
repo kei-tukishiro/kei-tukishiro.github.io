@@ -621,7 +621,7 @@ try {
       "url": "https://kei-tukishiro.github.io/",
       "image": "https://kei-tukishiro.github.io/ogp.png",
       "logo": "https://kei-tukishiro.github.io/avatar.png",
-      "description": "歌ってみた・歌枠を中心に活動する歌い手。ルームNo.4、ヴァンパイア、キメラ、酔いどれ知らず、ブリキノダンス、ロウワー、Fire◎Flower、ヒバナなどを歌唱。",
+      "description": "歌ってみた・歌枠を中心に活動する歌い手。ルームNo.4、ヴァンパイア、キメラ、酔いどれ知らず、ブリキノダンス、ロウワー、Fire◎Flower、ヒバナ、CocktaiLなどを歌唱。",
       "genre": ["歌ってみた", "J-POP", "ボカロ"],
       "member": { "@id": "https://kei-tukishiro.github.io/#person" },
       "sameAs": [
@@ -772,9 +772,15 @@ try {
 
 
   <nav class="links" aria-label="公式リンク" data-en-label="Official links">
-    <a class="link feature new" href="https://youtu.be/ZZTmmAHzPWo" target="_blank" rel="noopener">
+    <a class="link feature new" href="https://youtu.be/HIg8OpgdT4s" target="_blank" rel="noopener">
       <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1.6 5.6 6.2 4.4-6.2 4.4V7.6ZM11 10.5v3l2.1-1.5L11 10.5Z"/></svg></span>
-      <span class="txt"><span class="label" data-en="HIBANA / DECO*27<span class=&quot;badge badge-new&quot;>NEW</span>">新着『ヒバナ / DECO*27』<span class="badge badge-new">NEW</span></span><span class="sub" data-en="Covered by Kei Tukishiro ・ 2026.12.05">covered 月城 螢 ／ 2026.12.05 公開</span></span>
+      <span class="txt"><span class="label" data-en="CocktaiL / XYZ<span class=&quot;badge badge-new&quot;>NEW</span>">新着『CocktaiL / XYZ』<span class="badge badge-new">NEW</span></span><span class="sub" data-en="Covered by Kei Tukishiro ・ 2026.12.12">covered 月城 螢 ／ 2026.12.12 公開</span></span>
+      <span class="arrow">›</span>
+    </a>
+
+    <a class="link feature" href="https://youtu.be/ZZTmmAHzPWo" target="_blank" rel="noopener">
+      <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1.6 5.6 6.2 4.4-6.2 4.4V7.6ZM11 10.5v3l2.1-1.5L11 10.5Z"/></svg></span>
+      <span class="txt"><span class="label" data-en="HIBANA / DECO*27">『ヒバナ / DECO*27』</span><span class="sub" data-en="Covered by Kei Tukishiro ・ 2026.12.05">covered 月城 螢 ／ 2026.12.05 公開</span></span>
       <span class="arrow">›</span>
     </a>
 
@@ -868,6 +874,7 @@ try {
   var LANG_KEY = 'kei-lang';
   var INTRO_KEY = 'kei-intro-done';
   var HIBANA_URL = 'https://youtu.be/ZZTmmAHzPWo';
+  var COCKTAIL_URL = 'https://youtu.be/HIg8OpgdT4s';
   var docEl = document.documentElement;
 
   var lang = 'ja';
@@ -920,13 +927,21 @@ try {
     en: 'Which one? Let&#39;s chat for a bit. 🐾'
   };
   var LBL_HIBANA_LINK = { ja: '▶ YouTube で聴く', en: '▶ Watch on YouTube' };
+  var LBL_COCKTAIL_LINK = { ja: '▶ YouTube で聴く', en: '▶ Watch on YouTube' };
   var LBL_GUIDE_OPEN = { ja: '🌙 ガイドをひらく', en: '🌙 Open the guide' };
   var PICKS = [
-    { key: 'hibana', label: { ja: '🎵 新着『ヒバナ』を聴く', en: '🎵 Hear the new “Hibana”' } },
+    { key: 'cocktail', label: { ja: '🎵 新着『CocktaiL』を聴く', en: '🎵 Hear the new “CocktaiL”' } },
     { key: 'guide', label: { ja: '🌙 歌枠ってどんな感じ？', en: '🌙 What’s a singing stream like?' } },
     { key: 'babu', label: { ja: '🐾 バブについて', en: '🐾 About Babu' } }
   ];
   var REPLIES = {
+    cocktail: {
+      text: {
+        ja: '12月12日に公開した新しいカバー『CocktaiL / XYZ』だよ！ 夜に似合う1曲、ぜひ聴いてみてね🍸',
+        en: 'It&#39;s Kei&#39;s newest cover, “CocktaiL / XYZ”, out December 12. A song made for the night — have a listen. 🍸'
+      },
+      action: 'cocktail'
+    },
     hibana: {
       text: {
         ja: '12月5日に公開した新しいカバー『ヒバナ / DECO*27』だよ！ 螢の熱い歌声、ぜひ聴いてみてね🔥',
@@ -973,12 +988,12 @@ try {
     if (SLOT === 'day') return [
       g,
       { ja: '今日もお昼どきだね。夜の配信まで、のんびりしていってね。', en: 'Daytime again. Take it easy until tonight&#39;s stream.' },
-      { ja: '新着の『ヒバナ』、もう聴いた？ 下のボタンからどうぞ🔥', en: 'Have you heard the new cover “Hibana” yet? The button below is right there. 🔥' }
+      { ja: '新着の『CocktaiL』、もう聴いた？ 下のボタンからどうぞ🍸', en: 'Have you heard the new cover “CocktaiL” yet? The button below is right there. 🍸' }
     ];
     if (SLOT === 'night') return [
       g,
       { ja: '夜だよ！ 24:00ごろから配信がはじまるから、一緒に待とうね🌙', en: 'It&#39;s evening! The stream starts around 24:00 JST — let&#39;s wait together. 🌙' },
-      { ja: '新着の『ヒバナ』、もう聴いた？ 下のボタンからどうぞ🔥', en: 'Have you heard the new cover “Hibana” yet? The button below is right there. 🔥' }
+      { ja: '新着の『CocktaiL』、もう聴いた？ 下のボタンからどうぞ🍸', en: 'Have you heard the new cover “CocktaiL” yet? The button below is right there. 🍸' }
     ];
     return [
       g,
@@ -1208,7 +1223,9 @@ try {
       var r = REPLIES[state.key];
       html = t(r.text);
       elNext.hidden = true;
-      if (r.action === 'hibana') {
+      if (r.action === 'cocktail') {
+        buttons.push('<a class="mini-link" href="' + COCKTAIL_URL + '" target="_blank" rel="noopener">' + t(LBL_COCKTAIL_LINK) + '</a>');
+      } else if (r.action === 'hibana') {
         buttons.push('<a class="mini-link" href="' + HIBANA_URL + '" target="_blank" rel="noopener">' + t(LBL_HIBANA_LINK) + '</a>');
       } else if (r.action === 'guide') {
         buttons.push('<button type="button" class="mini-link" data-open-guide="1">' + t(LBL_GUIDE_OPEN) + '</button>');
